@@ -56,3 +56,7 @@ This was my individual project. I independently worked on:
 - Safety monitoring
 - Security monitoring systems
 
+  ## Python Source Code
+
+[View Python Code](code.py)
+
